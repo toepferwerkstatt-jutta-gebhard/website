@@ -7,7 +7,6 @@ dist-ssr/
 
 # IDE and editor directories
 .vscode/
-.github/
 
 # Local environment files
 .env

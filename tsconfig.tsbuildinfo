@@ -1,1 +1,1 @@
-{"root":["./src/home.tsx","./src/main.tsx"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/navigationbar.tsx","./src/main.tsx","./src/routes.tsx","./src/vite-env.d.ts","./src/pages/birthdays.tsx","./src/pages/courses.tsx","./src/pages/gallery.tsx","./src/pages/home.tsx","./src/pages/imprint.tsx","./src/pages/prices.tsx","./src/pages/privacy.tsx"],"version":"5.9.3"}

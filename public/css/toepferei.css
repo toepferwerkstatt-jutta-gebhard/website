@@ -1,5 +1,3 @@
-
-
 .navbar-brand{
     font-family: "Lucida Handwriting", cursive;;
 }
@@ -15,14 +13,7 @@ body {
     object-fit: cover;
 }
 
-.navbar-dark {
-    background-color: #000000 !important;
-}
 
-.btn-primary {
-    background-color: #000000 !important;
-    border-color: #000000 !important;
-}
 
 .rounded-circle {
     border-radius: 50% !important;
@@ -110,4 +101,130 @@ hr {
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center 30%;
+}
+
+.navigation-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1030;
+    width: 100%;
+}
+
+.navigation-toolbar {
+    min-height: 3.5rem;
+    padding: 0.5rem 1rem;
+    border: 0;
+    border-radius: 0;
+    background: #000;
+}
+
+.navigation-toolbar,
+.navigation-links,
+.navigation-toolbar [data-part="start"],
+.navigation-toolbar [data-part="end"] {
+    display: flex;
+    align-items: center;
+}
+
+.navigation-toolbar [data-part="start"] {
+    margin-right: auto;
+}
+
+.navigation-toolbar [data-part="end"] {
+    margin-left: auto;
+}
+
+.navigation-links {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.navigation-brand {
+    color: white;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: 1.25rem;
+    text-decoration: none;
+}
+
+.home-carousel {
+    position: relative;
+    margin-bottom: 4rem;
+}
+
+.home-carousel-slide {
+    position: relative;
+    height: 32rem;
+    background-color: #777;
+}
+
+.home-carousel-slide > .img-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 32rem;
+    object-fit: cover;
+}
+
+.home-carousel-slide > .container {
+    position: relative;
+    z-index: 10;
+}
+
+.home-carousel-slide .carousel-caption {
+    position: absolute;
+    bottom: 3rem;
+    left: 0;
+    width: 100%;
+    color: white;
+}
+
+.home-carousel-slide .carousel-caption.text-left {
+    text-align: left;
+}
+
+.home-carousel-slide .carousel-caption.text-center {
+    text-align: center;
+}
+
+.home-carousel-slide .carousel-caption.text-right {
+    text-align: right;
+}
+
+.home-carousel [data-part="content"] {
+    overflow: hidden;
+}
+
+.home-carousel [data-part="prev"],
+.home-carousel [data-part="next"] {
+    position: absolute;
+    top: 50%;
+    z-index: 20;
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 2.25rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.home-carousel [data-part="prev"] {
+    left: 1rem;
+}
+
+.home-carousel [data-part="next"] {
+    right: 1rem;
+}
+
+.home-carousel [data-part="indicators"] {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    z-index: 20;
+    transform: translateX(-50%);
 }
