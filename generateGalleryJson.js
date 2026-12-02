@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT_DIR = 'gallery';
-const OUTPUT_FILE = 'gallery.json';
+const ROOT_DIR = 'public/gallery';
+const OUTPUT_FILE = 'public/gallery.json';
 const SUPPORTED_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.gif', '.webp'];
 
 function generateGalleryJson() {
