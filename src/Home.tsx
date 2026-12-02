@@ -1,4 +1,6 @@
-const navItems = [
+import type { ReactNode } from 'react'
+
+const navItems: readonly [label: string, href: string][] = [
   ['Kurse', '/kurse.html'],
   ['Galerie', '/galerie.html'],
   ['Preise', '/preise.html'],
@@ -7,7 +9,7 @@ const navItems = [
   ['Datenschutz', '/datenschutz.html'],
 ]
 
-function Header() {
+function Header(): ReactNode {
   return (
     <header>
       <nav className="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
@@ -27,7 +29,7 @@ function Header() {
   )
 }
 
-function Carousel() {
+function Carousel(): ReactNode {
   return (
     <div id="carousel" className="carousel slide" data-ride="carousel">
       <ol className="carousel-indicators">
@@ -66,7 +68,7 @@ function Carousel() {
   )
 }
 
-export default function App() {
+export default function App(): ReactNode {
   return (
     <>
       <Header />
@@ -112,7 +114,7 @@ export default function App() {
               <p>Bitte direkt vor der Töpferwerkstatt oder auf den öffentlichen Parkplätzen parken und nicht in den Hofeinfahrten der Nachbarn wenden.</p>
             </div>
             <div className="col-md-5">
-              <iframe title="Anfahrt zur Töpferwerkstatt" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1743.6617759530263!2d8.977929140174727!3d49.09536693888429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479781556fbaa77f%3A0x17556bca4745e825!2sIm%20Schelmengrund%201%2C%2075031%20Eppingen!5e0!3m2!1sde!2sde!4v1744404872149!5m2!1sde!2sde" width="300" height="300" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+              <iframe title="Anfahrt zur Töpferwerkstatt" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1743.6617759530263!2d8.977929140174727!3d49.09536693888429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479781556fbaa77f%3A0x17556bca4745e825!2sIm%20Schelmengrund%201%2C%2075031%20Eppingen!5e0!3m2!1sde!2sde!4v1744404872149!5m2!1sde!2sde" width="300" height="300" style={{ border: 0 }} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
             </div>
           </div>
           <hr className="featurette-divider" />
